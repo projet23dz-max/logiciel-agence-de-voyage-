@@ -1,26 +1,26 @@
 {
-  "version": "2.1.1",
-  "file": "Wakala-Pro-Setup-2.1.1.exe",
-  "size": 124131081,
-  "sha256": "fab0e913ed4d1596352a620008f51f121c14bc8fa64ac3424b14daaf28394763",
+  "version": "2.2.0",
+  "file": "Wakala-Pro-Setup-2.2.0.exe",
+  "size": 124133051,
+  "sha256": "114500ebc6b6cbdca3dab43c49b53ceb4deddcfd435fe3977723effdea790c19",
   "parts": [
     {
-      "name": "Wakala-Pro-Setup-2.1.1.exe.part0",
+      "name": "Wakala-Pro-Setup-2.2.0.exe.part0",
       "size": 47185920
     },
     {
-      "name": "Wakala-Pro-Setup-2.1.1.exe.part1",
+      "name": "Wakala-Pro-Setup-2.2.0.exe.part1",
       "size": 47185920
     },
     {
-      "name": "Wakala-Pro-Setup-2.1.1.exe.part2",
-      "size": 29759241
+      "name": "Wakala-Pro-Setup-2.2.0.exe.part2",
+      "size": 29761211
     }
   ],
-  "date": "2026-11-19",
+  "date": "2026-11-22",
   "notes": {
-    "ar": "طباعة من كل صفحة مع معاينة: الديون حسب البحث أو الوسيط مع المجموع، جداول الزبون، عدة زبائن معا، الخزينة (الحركات، اليومية، الإقفالات، كل الحسابات) • إرسال PDF عبر واتساب • تغيير ترتيب الأعمدة بالسحب • أزرار النوافذ ظاهرة على الهاتف • كتابة أوضح في الوضع الداكن • مؤثرات الطائرة: عند التنقل، احتفال عند البيع، ختم «مسدد»، نافذة طائرة في الرئيسية، مؤشر طائرة (قابلة للإيقاف من المظهر)",
-    "fr": "Impression depuis chaque page avec aperçu (dettes filtrées, client, plusieurs clients, trésorerie) • PDF par WhatsApp • Colonnes déplaçables • Fenêtres adaptées au téléphone • Lisibilité en thème sombre • Effets « voyage » réglables",
-    "en": "Page prints with preview, PDF via WhatsApp, movable columns, phone dialogs, dark theme readability, travel effects"
+    "ar": "يدفع عنه: زبون يدفع عن زبون آخر مع تبويب «ديون يتكفل بها» وطباعة كشف الحساب معها، ربط الأسماء القديمة للوسطاء ببطاقة الزبون، مربعات تحديد في صفحة الديون مع «طباعة المحددين» بمجموع فرعي لكل زبون ومجموع عام.",
+    "fr": "« Payé par » : un client paie pour un autre (onglet « dettes prises en charge », relevé et reste dû avec elles), liaison des anciens noms d'intermédiaire à une fiche client, cases à cocher dans les dettes avec « imprimer la sélection » (sous-total par client et total général).",
+    "en": "\"Paid by\": a customer pays for another (covered debts tab, statement and debts prints including them), link old intermediary names to a customer record, checkboxes in Debts with \"print selected\" (subtotal per customer and grand total)."
   }
 }
