@@ -1,26 +1,26 @@
 {
-  "version": "2.2.1",
-  "file": "Wakala-Pro-Setup-2.2.1.exe",
-  "size": 124133878,
-  "sha256": "365c7767d5ea733c1e590619a495004a873f9c1f67300a8bf551ef04880a52ed",
+  "version": "2.2.2",
+  "file": "Wakala-Pro-Setup-2.2.2.exe",
+  "size": 124136943,
+  "sha256": "565cc26967e682a8b3f673ab43fe4ae3cae9c9c92f9ed9c60309ab61396816ed",
   "parts": [
     {
-      "name": "Wakala-Pro-Setup-2.2.1.exe.part0",
+      "name": "Wakala-Pro-Setup-2.2.2.exe.part0",
       "size": 47185920
     },
     {
-      "name": "Wakala-Pro-Setup-2.2.1.exe.part1",
+      "name": "Wakala-Pro-Setup-2.2.2.exe.part1",
       "size": 47185920
     },
     {
-      "name": "Wakala-Pro-Setup-2.2.1.exe.part2",
-      "size": 29762038
+      "name": "Wakala-Pro-Setup-2.2.2.exe.part2",
+      "size": 29765103
     }
   ],
   "date": "2026-11-22",
   "notes": {
-    "ar": "إصلاح أيقونة البرنامج في شريط المهام: تعاد توجيه الاختصارات القديمة (PALM TOURS) إلى Wakala Pro مع الشعار، في الشريط وسطح المكتب وقائمة ابدأ.",
-    "fr": "Icône de la barre des tâches : les anciens raccourcis (PALM TOURS) sont repointés vers Wakala Pro avec son logo (barre des tâches, bureau, menu Démarrer).",
-    "en": "Taskbar icon fix: old PALM TOURS shortcuts are repointed to Wakala Pro with its logo (taskbar, desktop, Start menu)."
+    "ar": "النسخ الاحتياطي: البرنامج يجد PostgreSQL تلقائيا مهما كانت نسختها (لا مزيد من خطأ pg_dump introuvable). وتفعيل كامل لميزات 2.2: يدفع عنه، ديون يتكفل بها، التحديد والطباعة في صفحة الديون.",
+    "fr": "Sauvegarde : PostgreSQL trouvé automatiquement quelle que soit sa version (fin de l'erreur pg_dump introuvable). Activation complète des nouveautés 2.2 : « payé par », dettes prises en charge, sélection et impression dans les dettes.",
+    "en": "Backup: PostgreSQL found automatically whatever its version (no more pg_dump not found error). Full activation of 2.2 features: paid by, covered debts, selection and printing in Debts."
   }
 }
