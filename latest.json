@@ -1,26 +1,26 @@
 {
-  "version": "2.2.2",
-  "file": "Wakala-Pro-Setup-2.2.2.exe",
-  "size": 124136943,
-  "sha256": "565cc26967e682a8b3f673ab43fe4ae3cae9c9c92f9ed9c60309ab61396816ed",
+  "version": "2.2.3",
+  "file": "Wakala-Pro-Setup-2.2.3.exe",
+  "size": 124136924,
+  "sha256": "461aa0fdfa6cd7795963be1ae5604fd66acadb0d37bf00817d401cbd0ecdda79",
   "parts": [
     {
-      "name": "Wakala-Pro-Setup-2.2.2.exe.part0",
+      "name": "Wakala-Pro-Setup-2.2.3.exe.part0",
       "size": 47185920
     },
     {
-      "name": "Wakala-Pro-Setup-2.2.2.exe.part1",
+      "name": "Wakala-Pro-Setup-2.2.3.exe.part1",
       "size": 47185920
     },
     {
-      "name": "Wakala-Pro-Setup-2.2.2.exe.part2",
-      "size": 29765103
+      "name": "Wakala-Pro-Setup-2.2.3.exe.part2",
+      "size": 29765084
     }
   ],
-  "date": "2026-11-22",
+  "date": "2026-11-29",
   "notes": {
-    "ar": "النسخ الاحتياطي: البرنامج يجد PostgreSQL تلقائيا مهما كانت نسختها (لا مزيد من خطأ pg_dump introuvable). وتفعيل كامل لميزات 2.2: يدفع عنه، ديون يتكفل بها، التحديد والطباعة في صفحة الديون.",
-    "fr": "Sauvegarde : PostgreSQL trouvé automatiquement quelle que soit sa version (fin de l'erreur pg_dump introuvable). Activation complète des nouveautés 2.2 : « payé par », dettes prises en charge, sélection et impression dans les dettes.",
-    "en": "Backup: PostgreSQL found automatically whatever its version (no more pg_dump not found error). Full activation of 2.2 features: paid by, covered debts, selection and printing in Debts."
+    "ar": "مؤشر الفأرة على شكل طائرة أعيد رسمه مثل السهم العادي: الطائرة تشير إلى الأعلى واليسار ورأسها هو نقطة النقر بالضبط، ولم تعد مائلة فوق الأزرار.",
+    "fr": "Curseur avion redessiné comme la flèche habituelle : l'avion pointe en haut à gauche et son nez est exactement le point du clic ; plus incliné sur les boutons.",
+    "en": "Plane cursor redrawn like the normal arrow: points up-left with its nose exactly at the click point; no longer tilted over buttons."
   }
 }
