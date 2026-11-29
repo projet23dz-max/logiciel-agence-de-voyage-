@@ -1,26 +1,26 @@
 {
-  "version": "2.4.1",
-  "file": "Wakala-Pro-Setup-2.4.1.exe",
-  "size": 129293612,
-  "sha256": "8da54d09958ab2cd3ceed75ec5d1cdf80b7f8d45462010a53a72d2ebf6dc6335",
+  "version": "2.4.2",
+  "file": "Wakala-Pro-Setup-2.4.2.exe",
+  "size": 129293974,
+  "sha256": "8e0adc1bcabdd567a10ca251291e9d9644004dba49eb722a94d794d594038fdd",
   "parts": [
     {
-      "name": "Wakala-Pro-Setup-2.4.1.exe.part0",
+      "name": "Wakala-Pro-Setup-2.4.2.exe.part0",
       "size": 47185920
     },
     {
-      "name": "Wakala-Pro-Setup-2.4.1.exe.part1",
+      "name": "Wakala-Pro-Setup-2.4.2.exe.part1",
       "size": 47185920
     },
     {
-      "name": "Wakala-Pro-Setup-2.4.1.exe.part2",
-      "size": 34921772
+      "name": "Wakala-Pro-Setup-2.4.2.exe.part2",
+      "size": 34922134
     }
   ],
   "date": "2026-11-29",
   "notes": {
-    "ar": "إصلاح أدوات الشبكة: «تحضير هذا الحاسوب» والأوامر التي تحتاج صلاحيات المدير كانت تفشل عندما يحتوي اسم مستخدم Windows على مسافة (مثل palm tours) وتظهر رسالة «رُفضت الموافقة» خطأً.",
-    "fr": "Correctif outils réseau : « Préparer ce poste » et les actions administrateur échouaient quand le dossier utilisateur Windows contient une espace (ex. palm tours), avec le faux message « Autorisation refusée ».",
-    "en": "Network tools fix: “Prepare this PC” and administrator actions failed when the Windows user folder contains a space (e.g. palm tours), showing a false “permission refused” message."
+    "ar": "اتصال ثابت: الحاسوب الخادم لا يدخل في السكون ما دام الخادم يعمل (كان سبب «انقطع الاتصال بالخادم» وانقطاع الاتصال المتكرر). الاتصال بقاعدة البيانات يبقى حيا ويُعاد بعد الانقطاع. حاسوب الموظف لا يغيّر عنوان الخادم عند أول بطء.",
+    "fr": "Connexion stable : le poste serveur ne se met plus en veille pendant que le serveur tourne (cause de « Connexion au serveur perdue »). Connexions PostgreSQL maintenues et reprises après coupure. Le poste employé ne change plus d'adresse au moindre ralentissement.",
+    "en": "Stable connection: the server PC no longer sleeps while the server runs (cause of “connection lost”). Database connections kept alive and resumed after interruption. Employee PCs no longer switch server address on a single slowdown."
   }
 }
