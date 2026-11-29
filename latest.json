@@ -1,26 +1,26 @@
 {
-  "version": "2.2.3",
-  "file": "Wakala-Pro-Setup-2.2.3.exe",
-  "size": 124136924,
-  "sha256": "461aa0fdfa6cd7795963be1ae5604fd66acadb0d37bf00817d401cbd0ecdda79",
+  "version": "2.3.0",
+  "file": "Wakala-Pro-Setup-2.3.0.exe",
+  "size": 124182489,
+  "sha256": "f6f537e14fa04b76d23ad965c2ceb69c8203b1f3511d1f301daf99ea3cba0244",
   "parts": [
     {
-      "name": "Wakala-Pro-Setup-2.2.3.exe.part0",
+      "name": "Wakala-Pro-Setup-2.3.0.exe.part0",
       "size": 47185920
     },
     {
-      "name": "Wakala-Pro-Setup-2.2.3.exe.part1",
+      "name": "Wakala-Pro-Setup-2.3.0.exe.part1",
       "size": 47185920
     },
     {
-      "name": "Wakala-Pro-Setup-2.2.3.exe.part2",
-      "size": 29765084
+      "name": "Wakala-Pro-Setup-2.3.0.exe.part2",
+      "size": 29810649
     }
   ],
   "date": "2026-11-29",
   "notes": {
-    "ar": "مؤشر الفأرة على شكل طائرة أعيد رسمه مثل السهم العادي: الطائرة تشير إلى الأعلى واليسار ورأسها هو نقطة النقر بالضبط، ولم تعد مائلة فوق الأزرار.",
-    "fr": "Curseur avion redessiné comme la flèche habituelle : l'avion pointe en haut à gauche et son nez est exactement le point du clic ; plus incliné sur les boutons.",
-    "en": "Plane cursor redrawn like the normal arrow: points up-left with its nose exactly at the click point; no longer tilted over buttons."
+    "ar": "جديد: الشبكة الداخلية — رسائل فورية بين الموظفين (خاصة، مجموعة الوكالة، مجموعات)، ✓✓ قُرئت، يكتب الآن، إشعارات وعدد غير المقروء، رسائل الانقطاع تُرسل عند عودة الاتصال، مشاركة بطاقة زبون أو بيع، تنبيه عاجل 🚨 فوق كل النوافذ مع زر تمّ، واكتشاف تلقائي للحاسوب الخادم. إغلاق النافذة يبقي البرنامج بجانب الساعة.",
+    "fr": "Nouveau : messagerie interne — discussions privées, groupe de l'agence et groupes, lu ✓✓, « écrit… », notifications et non lus, messages en attente envoyés au retour de la connexion, partage de fiches client ou vente, alerte urgente 🚨 au premier plan avec « تمّ », découverte automatique du poste serveur. Fermer la fenêtre garde le logiciel près de l'horloge.",
+    "en": "New: team chat — private chats, agency group and groups, read receipts, typing indicator, notifications and unread count, offline messages sent on reconnect, share customer or sale records, urgent 🚨 alert on top of all windows with Done button, automatic server discovery. Closing the window keeps the app near the clock."
   }
 }
