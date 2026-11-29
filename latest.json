@@ -1,26 +1,26 @@
 {
-  "version": "2.4.0",
-  "file": "Wakala-Pro-Setup-2.4.0.exe",
-  "size": 129293235,
-  "sha256": "6863aff2f8d0f5ff7d8ec25950abb60099d771707b23ce31c42052699fffbc5a",
+  "version": "2.4.1",
+  "file": "Wakala-Pro-Setup-2.4.1.exe",
+  "size": 129293612,
+  "sha256": "8da54d09958ab2cd3ceed75ec5d1cdf80b7f8d45462010a53a72d2ebf6dc6335",
   "parts": [
     {
-      "name": "Wakala-Pro-Setup-2.4.0.exe.part0",
+      "name": "Wakala-Pro-Setup-2.4.1.exe.part0",
       "size": 47185920
     },
     {
-      "name": "Wakala-Pro-Setup-2.4.0.exe.part1",
+      "name": "Wakala-Pro-Setup-2.4.1.exe.part1",
       "size": 47185920
     },
     {
-      "name": "Wakala-Pro-Setup-2.4.0.exe.part2",
-      "size": 34921395
+      "name": "Wakala-Pro-Setup-2.4.1.exe.part2",
+      "size": 34921772
     }
   ],
   "date": "2026-11-29",
   "notes": {
-    "ar": "جديد: إرسال الملفات في المحادثة (مع الاستئناف بعد الانقطاع ومعاينة الصور)، المكتبة المشتركة مع النسخ والسلة، الطباعة على طابعة الوكالة من أي حاسوب، وأدوات الشبكة: تحضير الحاسوب، مشاركة الطابعة وإضافتها للطباعة من كل البرامج، طابعة بعنوان IP، فحص شامل واختبار الاتصال. البيع: المسؤول / الوسيط إلزامي فقط في البيع بالدين.",
-    "fr": "Nouveau : fichiers dans la messagerie (reprise après coupure, aperçu des images), bibliothèque partagée avec versions et corbeille, impression sur l'imprimante de l'agence depuis n'importe quel poste, outils réseau : préparer le poste, partager et ajouter l'imprimante (impression depuis tous les logiciels), imprimante par IP, analyse complète et test de connexion. Vente : responsable obligatoire seulement à crédit.",
-    "en": "New: files in team chat (resume after interruption, image preview), shared library with versions and trash, printing on the agency printer from any PC, network tools: prepare PC, share and add the printer (print from any program), printer by IP, full check and connection test. Sale: responsible required only on credit."
+    "ar": "إصلاح أدوات الشبكة: «تحضير هذا الحاسوب» والأوامر التي تحتاج صلاحيات المدير كانت تفشل عندما يحتوي اسم مستخدم Windows على مسافة (مثل palm tours) وتظهر رسالة «رُفضت الموافقة» خطأً.",
+    "fr": "Correctif outils réseau : « Préparer ce poste » et les actions administrateur échouaient quand le dossier utilisateur Windows contient une espace (ex. palm tours), avec le faux message « Autorisation refusée ».",
+    "en": "Network tools fix: “Prepare this PC” and administrator actions failed when the Windows user folder contains a space (e.g. palm tours), showing a false “permission refused” message."
   }
 }
