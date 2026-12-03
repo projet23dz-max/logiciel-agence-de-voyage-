@@ -1,26 +1,26 @@
 {
-  "version": "2.5.0",
-  "file": "Wakala-Pro-Setup-2.5.0.exe",
-  "size": 129303218,
-  "sha256": "9fed5463597543fef556714d5011f8bff882bd110295fc08e0d515e91f20125a",
+  "version": "2.6.0",
+  "file": "Wakala-Pro-Setup-2.6.0.exe",
+  "size": 129327739,
+  "sha256": "d9d7d60ae15f82fe161594513b0bb603adc2f104097085183792a7e0f4555d3a",
   "parts": [
     {
-      "name": "Wakala-Pro-Setup-2.5.0.exe.part0",
+      "name": "Wakala-Pro-Setup-2.6.0.exe.part0",
       "size": 47185920
     },
     {
-      "name": "Wakala-Pro-Setup-2.5.0.exe.part1",
+      "name": "Wakala-Pro-Setup-2.6.0.exe.part1",
       "size": 47185920
     },
     {
-      "name": "Wakala-Pro-Setup-2.5.0.exe.part2",
-      "size": 34931378
+      "name": "Wakala-Pro-Setup-2.6.0.exe.part2",
+      "size": 34955899
     }
   ],
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "notes": {
-    "ar": "جديد: صفحة «عمليات اليوم» (بعنا، اشترينا، قبضنا، سددنا للموردين، المصاريف، الصافي، وكل العمليات بالساعة مع الموظف، والطباعة). الدفعات: تصحيح، نقل إلى بيع آخر، وإلغاء مباشرة من ملف الزبون والبيع وعمليات اليوم، والبحث برقم الوصل (Ctrl+K).",
-    "fr": "Nouveau : « Opérations du jour » (ventes, achats, encaissements, paiements fournisseurs, dépenses, net, fil horaire avec l'employé, impression). Paiements : corriger, déplacer vers une autre vente, annuler depuis la fiche client, la vente et le jour ; recherche par n° de reçu (Ctrl+K).",
-    "en": "New: “Today's operations” (sales, purchases, received, supplier payments, expenses, net, hourly feed with staff, print). Payments: correct, move to another sale, cancel from customer page, sale and day view; search by receipt number (Ctrl+K)."
+    "ar": "2.6.0: فلاتر متقدمة محفوظة في الزبائن والمبيعات والديون والموردين؛ إرسال PDF الديون عبر واتساب؛ تصحيح دفعات الموردين والمصاريف والرواتب والتسبيقات والتحويلات مع بقاء القيمة القديمة مشطوبة؛ لا شيء يُحذف (الملغى يبقى مشطوبا)؛ «عمليات اليوم» كاملة مع فتح كل سطر وأزرار إضافة سريعة؛ نافذة تأكيد قبل كل تسجيل؛ فواصل الآلاف والمبلغ بالحروف؛ إخفاء أقسام الرحلات والتسويق؛ نموذج البيع في أقسام؛ نظرة سريعة على الزبون؛ اختصارات لوحة المفاتيح.",
+    "fr": "2.6.0 : filtres avancés mémorisés (clients, ventes, dettes, fournisseurs) ; PDF des dettes par WhatsApp ; correction des paiements fournisseurs, dépenses, salaires, avances et transferts (ancienne valeur barrée) ; rien n'est effacé ; « Opérations du jour » complètes avec ouverture de chaque ligne et ajout rapide ; confirmation avant chaque enregistrement ; séparateur des milliers et montant en lettres ; masquer Voyages et Marketing ; vente en sections ; aperçu rapide du client ; raccourcis clavier.",
+    "en": "2.6.0: saved advanced filters (customers, sales, debts, suppliers); debts PDF via WhatsApp; edit supplier payments, expenses, salaries, advances and transfers (old value shown struck); nothing is deleted; complete Day operations with open/edit on every row and quick-add; confirmation before every save; thousands separators and amount in words; hide Trips and Marketing sections; sectioned sale form; customer quick view; keyboard shortcuts."
   }
 }
