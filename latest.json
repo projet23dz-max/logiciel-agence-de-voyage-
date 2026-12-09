@@ -1,26 +1,26 @@
 {
-  "version": "2.6.1",
-  "file": "Wakala-Pro-Setup-2.6.1.exe",
-  "size": 129329053,
-  "sha256": "8e7247deea2a474e3d19bbc84bccfe97e23cd7c2659a549add94e7c8c91e4982",
+  "version": "2.6.2",
+  "file": "Wakala-Pro-Setup-2.6.2.exe",
+  "size": 129330559,
+  "sha256": "81d554fd5da157bd92dd48fe2e5a0c2f776364f4b3d268297e57832f065c59d5",
   "parts": [
     {
-      "name": "Wakala-Pro-Setup-2.6.1.exe.part0",
+      "name": "Wakala-Pro-Setup-2.6.2.exe.part0",
       "size": 47185920
     },
     {
-      "name": "Wakala-Pro-Setup-2.6.1.exe.part1",
+      "name": "Wakala-Pro-Setup-2.6.2.exe.part1",
       "size": 47185920
     },
     {
-      "name": "Wakala-Pro-Setup-2.6.1.exe.part2",
-      "size": 34957213
+      "name": "Wakala-Pro-Setup-2.6.2.exe.part2",
+      "size": 34958719
     }
   ],
-  "date": "2026-12-05",
+  "date": "2026-12-09",
   "notes": {
-    "ar": "2.6.1: خانة المورد في عملية بيع جديدة تقبل الكتابة: اكتب جزءا من الاسم أو اختر من القائمة (الأسهم و Enter). نفس الشيء في كل قائمة فيها أكثر من 12 اختيارا.",
-    "fr": "2.6.1 : fournisseur d'une nouvelle vente — tapez une partie du nom ou choisissez dans la liste (flèches et Entrée). Idem pour toute liste de plus de 12 choix.",
-    "en": "2.6.1: supplier in a new sale — type part of the name or pick from the list (arrows and Enter). Same for any list with more than 12 choices."
+    "ar": "2.6.2: عمود «تعديل / استرجاع» في الديون والمبيعات وملف الزبون: سعر البيع − المدفوع ± التعديل = الباقي، مع النوع والتاريخ والسبب عند المرور. يظهر أيضا في الكشوف المطبوعة وPDF واتساب وفي فضاء الزبون.",
+    "fr": "2.6.2 : colonne « Ajustement / remboursement » dans les dettes, les ventes et la fiche client : prix − payé ± ajustement = reste, avec type, date et motif au survol. Aussi dans les imprimés, le PDF WhatsApp et l'espace client.",
+    "en": "2.6.2: 'Adjustment / refund' column in debts, sales and the customer file: price − paid ± adjustment = balance, with type, date and reason on hover. Also in prints, the WhatsApp PDF and the customer area."
   }
 }
