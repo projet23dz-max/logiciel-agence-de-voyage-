@@ -1,26 +1,26 @@
 {
-  "version": "2.6.2",
-  "file": "Wakala-Pro-Setup-2.6.2.exe",
-  "size": 129330559,
-  "sha256": "81d554fd5da157bd92dd48fe2e5a0c2f776364f4b3d268297e57832f065c59d5",
+  "version": "2.7.0",
+  "file": "Wakala-Pro-Setup-2.7.0.exe",
+  "size": 129337011,
+  "sha256": "6944eb4f98947a700ca6ff80dd2e486c35ee82a71705bf3372ed953562235928",
   "parts": [
     {
-      "name": "Wakala-Pro-Setup-2.6.2.exe.part0",
+      "name": "Wakala-Pro-Setup-2.7.0.exe.part0",
       "size": 47185920
     },
     {
-      "name": "Wakala-Pro-Setup-2.6.2.exe.part1",
+      "name": "Wakala-Pro-Setup-2.7.0.exe.part1",
       "size": 47185920
     },
     {
-      "name": "Wakala-Pro-Setup-2.6.2.exe.part2",
-      "size": 34958719
+      "name": "Wakala-Pro-Setup-2.7.0.exe.part2",
+      "size": 34965171
     }
   ],
-  "date": "2026-12-09",
+  "date": "2026-12-16",
   "notes": {
-    "ar": "2.6.2: عمود «تعديل / استرجاع» في الديون والمبيعات وملف الزبون: سعر البيع − المدفوع ± التعديل = الباقي، مع النوع والتاريخ والسبب عند المرور. يظهر أيضا في الكشوف المطبوعة وPDF واتساب وفي فضاء الزبون.",
-    "fr": "2.6.2 : colonne « Ajustement / remboursement » dans les dettes, les ventes et la fiche client : prix − payé ± ajustement = reste, avec type, date et motif au survol. Aussi dans les imprimés, le PDF WhatsApp et l'espace client.",
-    "en": "2.6.2: 'Adjustment / refund' column in debts, sales and the customer file: price − paid ± adjustment = balance, with type, date and reason on hover. Also in prints, the WhatsApp PDF and the customer area."
+    "ar": "تغيير تذكرة مفصّل (الغرامة على مورد الإصدار، والزبون يرى «رسوم التغيير» فقط)، تمديد الإقامة في الفندق، وشريط فترة موحّد في كل الجداول (1–15، 16–آخر الشهر، أسهم الفترة السابقة/التالية) مع كشف المورد حسب الفترة.",
+    "fr": "Changement de billet détaillé (pénalité au fournisseur d'émission, le client ne voit que « Frais de changement »), prolongation de séjour, et barre de période unique dans toutes les listes (1–15, 16–fin du mois, période précédente/suivante) avec relevé fournisseur par période.",
+    "en": "Detailed ticket change (penalty to the issuing supplier, customer sees only “Change fees”), hotel stay extension, and one period bar in every list (1–15, 16–end of month, previous/next period) with supplier statement by period."
   }
 }
