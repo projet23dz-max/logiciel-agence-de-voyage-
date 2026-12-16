@@ -1,26 +1,26 @@
 {
-  "version": "2.7.0",
-  "file": "Wakala-Pro-Setup-2.7.0.exe",
-  "size": 129337011,
-  "sha256": "6944eb4f98947a700ca6ff80dd2e486c35ee82a71705bf3372ed953562235928",
+  "version": "2.7.1",
+  "file": "Wakala-Pro-Setup-2.7.1.exe",
+  "size": 129336962,
+  "sha256": "68ece264024dcadaf5caa5f78c085a0a0a885a0574bd4b5c6bd6e5a7ac5a4955",
   "parts": [
     {
-      "name": "Wakala-Pro-Setup-2.7.0.exe.part0",
+      "name": "Wakala-Pro-Setup-2.7.1.exe.part0",
       "size": 47185920
     },
     {
-      "name": "Wakala-Pro-Setup-2.7.0.exe.part1",
+      "name": "Wakala-Pro-Setup-2.7.1.exe.part1",
       "size": 47185920
     },
     {
-      "name": "Wakala-Pro-Setup-2.7.0.exe.part2",
-      "size": 34965171
+      "name": "Wakala-Pro-Setup-2.7.1.exe.part2",
+      "size": 34965122
     }
   ],
   "date": "2026-12-16",
   "notes": {
-    "ar": "تغيير تذكرة مفصّل (الغرامة على مورد الإصدار، والزبون يرى «رسوم التغيير» فقط)، تمديد الإقامة في الفندق، وشريط فترة موحّد في كل الجداول (1–15، 16–آخر الشهر، أسهم الفترة السابقة/التالية) مع كشف المورد حسب الفترة.",
-    "fr": "Changement de billet détaillé (pénalité au fournisseur d'émission, le client ne voit que « Frais de changement »), prolongation de séjour, et barre de période unique dans toutes les listes (1–15, 16–fin du mois, période précédente/suivante) avec relevé fournisseur par période.",
-    "en": "Detailed ticket change (penalty to the issuing supplier, customer sees only “Change fees”), hotel stay extension, and one period bar in every list (1–15, 16–end of month, previous/next period) with supplier statement by period."
+    "ar": "تبسيط تغيير التذكرة: خانتان فقط، عمولة التغيير من المورد (تُضاف لسعر الشراء عند مورد الإصدار ولسعر البيع) ورسوم الوكالة (لسعر البيع). سعر الشراء في الجداول يشمل عمولات التغيير.",
+    "fr": "Changement de billet simplifié : frais de changement du fournisseur (achat chez le fournisseur d'émission + vente) et frais agence (vente). Le prix d'achat affiché inclut les frais de changement.",
+    "en": "Simplified ticket change: supplier change fee (added to purchase at the issuing supplier and to selling) and agency fee (selling). Displayed purchase price includes change fees."
   }
 }
